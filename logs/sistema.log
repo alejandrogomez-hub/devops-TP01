@@ -11,3 +11,16 @@
 [2026-05-08 18:21:36] ============================================
 [2026-05-08 18:21:36] Todas las tareas completadas exitosamente
 [2026-05-08 18:21:36] ============================================
+[2026-05-08 18:39:45] ============================================
+[2026-05-08 18:39:45] Iniciando script de automatización del sistema
+[2026-05-08 18:39:45] Directorio base: /root/devops-TP01
+[2026-05-08 18:39:45] ============================================
+[2026-05-08 18:39:45] === TAREA 1: Iniciando backup ===
+[2026-05-08 18:39:45] Backup completado en: /root/devops-TP01/backups/backup_2026-05-08_18-39-45 (0 archivos)
+[2026-05-08 18:39:45] === TAREA 2: Limpieza de archivos mayores a 7 días ===
+[2026-05-08 18:39:45] Limpieza completa. Archivos eliminados: 0
+[2026-05-08 18:39:45] === TAREA 3: Reporte de salud del sistema ===
+[2026-05-08 18:39:45] Reporte guardado en: /root/devops-TP01/logs/reporte_2026-05-08_18-39-45.txt
+[2026-05-08 18:39:45] ============================================
+[2026-05-08 18:39:45] Todas las tareas completadas exitosamente
+[2026-05-08 18:39:45] ============================================
